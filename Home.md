@@ -1,4 +1,4 @@
- ### Clapp\SzamlazzhuClient\Invoice
+### Clapp\SzamlazzhuClient\Invoice
 
 Egy számla adatait reprezentáló class.
 
